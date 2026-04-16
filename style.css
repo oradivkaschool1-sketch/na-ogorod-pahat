@@ -1,0 +1,10 @@
+ body {
+                background-color: lch(34.96% 60.43 315.24);
+           }
+            P {
+                background-color:red;
+                padding:5px; 
+                color:#FFFFFF; 
+                width:300px;
+                text-align: center;
+            }
